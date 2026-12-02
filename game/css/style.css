@@ -1,0 +1,38 @@
+/* EMBERWARD page shell: the 1280x720 canvas centred on a deep-teal cabinet
+   backdrop, scaled to fit any desktop window while keeping its 16:9 shape. */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #03161e;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #062a35;
+  box-shadow: 0 0 60px rgba(84, 224, 255, 0.22);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status,
+#probe {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
