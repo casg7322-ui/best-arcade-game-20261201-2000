@@ -872,7 +872,7 @@ function drawTitle(ctx, world) {
     bodyText(ctx, label, fx + 62, ly, 14.5, '#eafcff', 'left', true);
   });
 
-  const blink = Math.floor(world.time * 1.6) % 2 === 0;
+  const blink = world.time % 1.25 < 0.9;
   if (blink) outlinedText(ctx, 'INSERT COIN — PRESS ENTER', VIEW.width / 2, 614, 34, '#ffffff', 'center');
   bodyText(ctx, '3 LIVES · 12 WAVES · SLAY THE CINDERMAW', VIEW.width / 2, 652, 16, '#aee6ff', 'center', true);
   bodyText(ctx, `BEST ${fmt(world.best)} · CREDITS 1`, VIEW.width / 2, 684, 15, '#6f97a8', 'center', true);
@@ -917,7 +917,7 @@ function drawEndScreen(ctx, world) {
     text(ctx, value, cx, cy + 14, 27, '#ffffff', 'center');
   });
 
-  const blink = Math.floor(world.time * 1.6) % 2 === 0;
+  const blink = world.time % 1.25 < 0.9;
   if (blink) outlinedText(ctx, 'PRESS R TO PLAY AGAIN', VIEW.width / 2, 640, 30, '#ffffff', 'center');
   bodyText(ctx, `BEST ${fmt(world.best)}`, VIEW.width / 2, 678, 16, '#6f97a8', 'center', true);
 }

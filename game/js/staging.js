@@ -92,11 +92,11 @@ function stageWave(world) {
   place(world, 'chaser', 200, 380);
   place(world, 'chaser', 232, 350);
   place(world, 'weaver', 168, 320);
-  place(world, 'weaver', 140, 400);
+  place(world, 'weaver', 150, 380);
   place(world, 'chaser', 320, 340);
   place(world, 'shielded', 20, 360);
   place(world, 'dasher', 55, 300, { mode: 'telegraph', modeT: 0.3, lockAngle: 2.4, facing: 2.4 });
-  place(world, 'chaser', 118, 355);
+  place(world, 'chaser', 130, 300);
   place(world, 'weaver', 270, 330);
   place(world, 'small', 225, 250);
   place(world, 'small', 205, 265);
@@ -156,7 +156,7 @@ function stageBoss(world) {
   place(world, 'dasher', 95, 310, { mode: 'telegraph', modeT: 0.35, lockAngle: -1.2, facing: -1.2 });
   place(world, 'shielded', 340, 390);
   place(world, 'small', 205, 270);
-  place(world, 'weaver', 242, 300);
+  place(world, 'weaver', 228, 320);
   place(world, 'chaser', 130, 300);
 
   // A radial burst caught mid-flight.
